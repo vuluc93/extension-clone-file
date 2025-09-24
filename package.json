@@ -14,8 +14,15 @@
   "contributes": {
     "commands": [
       {
-        "command": "clone-files.helloWorld",
-        "title": "Hello World"
+        "command": "extension.cloneWithReplace",
+        "title": "Clone File With Replace"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "extension.cloneWithReplace",
+        "key": "ctrl+shift+w",
+        "when": "editorTextFocus"
       }
     ]
   },
